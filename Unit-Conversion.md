@@ -94,7 +94,8 @@ The stationxml-seed-converter automatically changes unit name case during conver
  |   V/m  | v/m |
  |   W/m**2 | w/m**2 |
  |   gap  | gap |
- |   count | count, counts |
+ |   counts | counts |
+ |   count | count |
  |   byte | byte, bytes |
  |   bit | bit, bits |
  |   bit/s | bit/s |
