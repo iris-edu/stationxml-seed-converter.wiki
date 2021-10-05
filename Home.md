@@ -1,4 +1,4 @@
-The Dataless<->StationXML converter is run by simple providing an input and output file or folder as arguments for the converter .jar. 
+The Dataless<->StationXML converter is run by simply providing an input and output file or folder as arguments for the converter .jar. 
 
 Example:
 
